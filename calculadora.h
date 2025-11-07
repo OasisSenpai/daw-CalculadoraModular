@@ -26,4 +26,9 @@ int multiplicar(int a, int b);
 */
 int dividir(int a, int b);
 
+/**
+* @brief Multiplica un numero por si mismo N veces.
+*/
+int potencia(int base, int exponente);
+
 #endif
